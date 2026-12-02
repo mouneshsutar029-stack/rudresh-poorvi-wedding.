@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rudresh & Poorvi | Wedding Invitation</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+background:#650000;color:#f8d98e;
+font-family:Georgia,serif;text-align:center;
+}
+section{
+min-height:100vh;padding:65px 18px;
+display:flex;flex-direction:column;
+justify-content:center;align-items:center;
+background:radial-gradient(ellipse,#950d0d,#480000);
+border-bottom:1px solid #c69a43;
+}
+h1{font-size:clamp(40px,10vw,65px);color:#ffdc91;margin:20px}
+h2{color:#ffda87;margin:20px}
+p{font-size:18px;line-height:1.9}
+.card{
+width:min(100%,430px);padding:35px 20px;
+border:3px double #e9c36c;border-radius:15px;
+background:#790909;box-shadow:0 0 30px #e8bb5260;
+}
+button{
+background:linear-gradient(135deg,#ffe5a0,#d49a42);
+color:#650000;border:0;border-radius:35px;
+padding:15px 30px;font-size:17px;
+font-weight:bold;margin:18px;cursor:pointer;
+}
+.om{font-size:65px;color:#ffd77c}
+.flowers{font-size:35px;margin:20px}
+.line{color:#ffd77c;margin:25px}
+.date{font-size:55px;color:#ffe0a0}
+.timer{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:25px}
+.box{border:1px solid gold;padding:15px 10px;border-radius:10px;min-width:75px}
+.box b{display:block;font-size:25px}
+.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;width:100%;margin-top:20px}
+.calendar div{padding:12px 2px;border:1px solid #bd914b}
+.selected{background:#ffdb85;color:#650000;border-radius:50%;font-weight:bold}
+a{color:#ffe1a0}
+footer{padding:40px;background:#350000}
+.music{position:fixed;bottom:20px;right:15px;border-radius:50%;padding:15px}
+</style>
+</head>
+
+<body>
+
+<section id="cover">
+<div class="card">
+<div class="om">ॐ</div>
+<div class="flowers">🌺 🪔 🌺</div>
+<p>WITH THE BLESSINGS OF GOD</p>
+<h1>RUDRESH</h1>
+<h2>&</h2>
+<h1>POORVI</h1>
+<div class="line">✦ ❀ ✦</div>
+<p>DECEMBER 13, 2026</p>
+<button onclick="document.getElementById('main').scrollIntoView()">OPEN INVITATION</button>
+</div>
+</section>
+
+<section id="main">
+<div class="flowers">🔔 🌺 🌿 🔔</div>
+<div class="om">ॐ</div>
+<p>S A V E &nbsp; T H E &nbsp; D A T E</p>
+<h1>Rudresh</h1>
+<h2>&</h2>
+<h1>Poorvi</h1>
+<div class="flowers">🪔 🌺 🪔</div>
+<h2>WEDDING INVITATION</h2>
+<p>With love, we invite you to celebrate our wedding.</p>
+</section>
+
+<section>
+<div class="card">
+<div class="om">ॐ</div>
+<h2>GROOM</h2>
+<h1>Rudresh</h1>
+<h2>&</h2>
+<h2>BRIDE</h2>
+<h1>Poorvi</h1>
+<div class="line">✦ ❀ ✦</div>
+<h2>WEDDING DETAILS</h2>
+<p>DATE : SUNDAY, 13 DECEMBER 2026</p>
+<p>TIME : 12:19 PM</p>
+<br>
+<h2>VENUE</h2>
+<p>SHRI MOUNESHWAR TEMPLE</p>
+<p>ITNAL 591235</p>
+<p>TQ: RAYBAG</p>
+<p>DIST: BELAGAVI</p>
+<p>KARNATAKA</p>
+<br>
+<p>WE ARE HONOURED AND BLESSED BY YOUR PRESENCE.</p>
+</div>
+</section>
+
+<section>
+<div class="om">🪔</div>
+<h2>WEDDING RECEPTION VENUE</h2>
+<div class="card">
+<p>Shri Mouneshwar Temple</p>
+<p>Itnal 591235</p>
+<p>Raybag, Belagavi, Karnataka</p>
+<a target="_blank" href="https://www.google.com/maps/search/?api=1&query=Shri+Mouneshwar+Temple+Itnal+Raybag+Belagavi">
+<button>OPEN IN MAPS</button>
+</a>
+</div>
+<div class="line">✦ ❀ ✦</div>
+<h2>Heartwarming Hosts</h2>
+<p>Badigera Natural Farms</p>
+<p>Pure. Traditional. Liquid Gold.</p>
+<p>badigeranaturalfarms@gmail.com</p>
+</section>
+
+<section>
+<h2>RECEPTION INFO</h2>
+<p>THE RECEPTION WILL TAKE PLACE AT</p>
+<div class="date">13</div>
+<h2>DECEMBER 2026</h2>
+<p>SUNDAY | 12:19 PM</p>
+<div class="timer">
+<div class="box"><b id="days">0</b>Days</div>
+<div class="box"><b id="hours">0</b>Hours</div>
+<div class="box"><b id="minutes">0</b>Minutes</div>
+<div class="box"><b id="seconds">0</b>Seconds</div>
+</div>
+<h2>WELCOME : 11:00 AM</h2>
+<h2>RECEPTION : 12:19 PM</h2>
+</section>
+
+<section>
+<h2>DECEMBER 2026</h2>
+<div class="card">
+<div class="calendar" id="cal"></div>
+</div>
+<button onclick="downloadCalendar()">ADD TO CALENDAR</button>
+</section>
+
+<footer>
+<div class="flowers">🌺 🪔 🌺</div>
+<h2>Rudresh & Poorvi</h2>
+<p>Your presence would be the greatest gift we could receive!</p>
+<button onclick="share()">💌 SHARE INVITATION ON WHATSAPP</button>
+<p>With love ❤️</p>
+</footer>
+
+<script>
+const target=new Date("2026-12-13T12:19:00+05:30").getTime();
+
+function countdown(){
+let d=target-Date.now();
+if(d<0)d=0;
+document.getElementById("days").textContent=Math.floor(d/86400000);
+document.getElementById("hours").textContent=Math.floor(d/3600000)%24;
+document.getElementById("minutes").textContent=Math.floor(d/60000)%60;
+document.getElementById("seconds").textContent=Math.floor(d/1000)%60;
+}
+countdown();
+setInterval(countdown,1000);
+
+const cal=document.getElementById("cal");
+["SUN","MON","TUE","WED","THU","FRI","SAT"].forEach(x=>{
+let e=document.createElement("div");e.textContent=x;cal.appendChild(e);
+});
+for(let i=0;i<2;i++)cal.appendChild(document.createElement("div"));
+for(let i=1;i<=31;i++){
+let e=document.createElement("div");
+e.textContent=i;
+if(i===13)e.className="selected";
+cal.appendChild(e);
+}
+
+function share(){
+let msg="❤️ Rudresh & Poorvi Wedding Invitation ❤️\n\nDate: 13 December 2026\nTime: 12:19 PM\nVenue: Shri Mouneshwar Temple, Itnal, Belagavi, Karnataka.\n\nWe warmly invite you!\n\n"+location.href;
+window.open("https://wa.me/?text="+encodeURIComponent(msg),"_blank");
+}
+
+function downloadCalendar(){
+let data="BEGIN:VCALENDAR\r\nVERSION:2.0\r\nBEGIN:VEVENT\r\nDTSTART:20261213T064900Z\r\nSUMMARY:Wedding of Rudresh and Poorvi\r\nLOCATION:Shri Mouneshwar Temple, Itnal, Belagavi\r\nEND:VEVENT\r\nEND:VCALENDAR";
+let a=document.createElement("a");
+a.href=URL.createObjectURL(new Blob([data],{type:"text/calendar"}));
+a.download="Rudresh-Poorvi-Wedding.ics";
+a.click();
+}
+</script>
+</body>
+</html>
